@@ -1,0 +1,12 @@
+# --- SECRETS (CRITICAL) ---
+.env
+
+# --- PYTHON / UV ---
+.venv/
+.uv/
+__pycache__/
+*.pyc
+
+# --- OS SPECIFIC ---
+.DS_Store
+Thumbs.db
